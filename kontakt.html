@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Muzej nauke u Novom Sadu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="gornja-traka"></div>
+
+  <header class="zaglavlje">
+    <div class="kontejner navigacija-okvir">
+      <a href="index.html" class="brend-link">
+        <img src="IMG/logo.png" alt="Logo Muzeja nauke" class="logo-slika">
+        <div class="brend-tekst">
+          <span class="brend-naziv">MUZEJ NAUKE</span>
+          <span class="brend-podnaziv">u Novom Sadu • Otvoreno: 09–20h</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-lista">
+          <li><a href="index.html">Početna</a></li>
+          <li><a href="izlozbe.html">Izložbe</a></li>
+          <li><a href="o-muzeju.html">O muzeju</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="naslov-stranice">
+      <div class="kontejner">
+        <h1>Kontakt</h1>
+        <p>Pošaljite pitanje ili zakažite posetu za školsku grupu, porodicu ili radionicu.</p>
+      </div>
+    </section>
+
+    <section class="kontakt-sekcija">
+      <div class="kontejner">
+        <div class="kontakt-mreza">
+          <div class="kontakt-info-kartica">
+            <h2>Informacije za posetioce</h2>
+            <p class="kontakt-uvod">Stojimo na raspolaganju za sve informacije o postavkama, terminima vođenja i ulaznicama.</p>
+
+            <div class="kontakt-stavka">
+              <strong>Adresa</strong>
+              <p>Bulevar oslobođenja 142, 21000 Novi Sad</p>
+            </div>
+
+            <div class="kontakt-stavka">
+              <strong>Radno vreme</strong>
+              <p>Ponedeljak – Nedelja: 09:00 – 20:00</p>
+            </div>
+
+            <div class="kontakt-stavka">
+              <strong>Telefon</strong>
+              <p>+381 21 555 0194</p>
+            </div>
+
+            <div class="kontakt-stavka">
+              <strong>Email</strong>
+              <p>info@muzejnauke-ns.rs</p>
+            </div>
+
+            <div class="kontakt-stavka">
+              <strong>Instagram</strong>
+              <p>@muzejnauke.ns</p>
+            </div>
+          </div>
+
+          <div class="kontakt-forma-kartica">
+            <h2>Pošaljite upit</h2>
+            <form action="#" method="post" class="kontakt-forma">
+              <div class="polje-grupa">
+                <label for="ime">Ime i prezime</label>
+                <input type="text" id="ime" name="ime" placeholder="Unesite vaše ime i prezime" required>
+              </div>
+
+              <div class="polje-grupa">
+                <label for="email">Email adresa</label>
+                <input type="email" id="email" name="email" placeholder="primer@email.com" required>
+              </div>
+
+              <div class="polje-grupa">
+                <label for="razlog">Vrsta posete</label>
+                <select id="razlog" name="razlog">
+                  <option value="pojedinacna">Pojedinačna poseta</option>
+                  <option value="grupna">Školska ili studentska grupa</option>
+                  <option value="radionica">Prijava za radionicu</option>
+                  <option value="ostalo">Opšte pitanje</option>
+                </select>
+              </div>
+
+              <div class="polje-grupa">
+                <label for="datum">Željeni datum posete</label>
+                <input type="date" id="datum" name="datum">
+              </div>
+
+              <div class="polje-grupa">
+                <label for="poruka">Poruka</label>
+                <textarea id="poruka" name="poruka" rows="4" placeholder="Napišite broj posetilaca ili dodatno pitanje..." required></textarea>
+              </div>
+
+              <button type="submit" class="dugme-slanje">Pošalji poruku</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="mapa-okvir">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=19.8250%2C45.2420%2C19.8520%2C45.2580&layer=mapnik"
+            title="Mapa Novog Sada">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="podnozje">
+    <div class="kontejner footer-okvir">
+      <p><strong>Lokacija:</strong> Bulevar oslobođenja 142, Novi Sad</p>
+      <p><strong>Telefon:</strong> +381 21 555 0194</p>
+      <p><strong>Email:</strong> info@muzejnauke-ns.rs</p>
+      <p><strong>Instagram:</strong> @muzejnauke.ns</p>
+    </div>
+  </footer>
+</body>
+</html>
